@@ -1,0 +1,10 @@
+2026-01-07 18:45:11,066 - INFO - Successfully connected to Binance Futures Testnet.
+2026-01-07 18:50:24,250 - INFO - Successfully connected to Binance Futures Testnet.
+2026-01-07 18:50:35,820 - INFO - Sending MARKET BUY order for BTCUSDT
+2026-01-07 18:50:36,176 - INFO - Order Successful! Full Response: {}
+2026-01-07 18:51:31,278 - INFO - Successfully connected to Binance Futures Testnet.
+2026-01-07 18:52:11,449 - INFO - Successfully connected to Binance Futures Testnet.
+2026-01-07 18:52:38,291 - INFO - Placing Stop-Limit BUY at Stop: 10000.0, Limit: 0
+2026-01-07 18:58:42,643 - INFO - Successfully connected to Binance Futures Testnet.
+2026-01-07 18:59:03,818 - INFO - Sending MARKET BUY order for BTCUSDT
+2026-01-07 18:59:04,208 - INFO - Order Successful! Full Response: {}
